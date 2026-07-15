@@ -1,0 +1,30 @@
+:root { font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif; color: #142033; background: #f4f6f8; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 1120px; min-height: 100vh; }
+button { font: inherit; }
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: 248px 1fr; }
+.sidebar { background: #0b1422; color: #fff; padding: 32px 22px; }
+.brand { font-weight: 800; letter-spacing: .12em; margin: 4px 12px 42px; }
+.brand span { color: #55a7ff; }
+nav { display: grid; gap: 8px; }
+nav button { border: 0; background: transparent; color: #9bacbf; text-align: left; padding: 13px 15px; border-radius: 10px; cursor: pointer; }
+nav button.active, nav button:hover { color: white; background: #17263b; }
+main { padding: 44px 52px; }
+header { display: flex; align-items: center; justify-content: space-between; }
+h1 { margin: 4px 0 8px; font-size: 34px; letter-spacing: -.03em; }
+h2 { margin: 8px 0 12px; }
+p { color: #647185; line-height: 1.65; }
+.eyebrow { color: #347fca; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.primary { background: #1479df; border: 0; color: white; padding: 12px 20px; border-radius: 10px; }
+.stage-line { margin: 42px 0 34px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.stage { min-height: 88px; background: white; border: 1px solid #dfe5eb; border-radius: 12px; padding: 15px; color: #8390a1; }
+.stage span { display: block; font-size: 12px; margin-bottom: 14px; }
+.stage.done { color: #2e6f49; border-color: #b8d9c5; background: #f3faf6; }
+.stage.current { color: #0f64b8; border-color: #6cb2f3; box-shadow: 0 8px 28px rgba(40, 112, 180, .12); }
+.workspace-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; }
+.panel { min-height: 250px; padding: 26px; background: white; border: 1px solid #e1e6ec; border-radius: 16px; }
+.panel.focus { background: #102238; color: white; border-color: #102238; }
+.panel.focus p { color: #aebdcd; }
+.choice { margin-top: 26px; padding: 16px; display: flex; justify-content: space-between; border-radius: 10px; background: #1c3653; }
+.choice span { color: #86bff5; }
+
